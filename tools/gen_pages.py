@@ -275,7 +275,7 @@ def render(slug, p):
 <section class="faq"><h2>Common questions</h2>{faq}</section>
 <h2>More guides</h2>
 <ul class="more">{more}</ul>
-<p class="note">General information for Canadians, not tax or investment advice. Confirm your contribution room with CRA.</p>
+<p class="note">General information for Canadians, not tax or investment advice. Confirm your contribution room with CRA. · <a href="/privacy">Privacy policy</a></p>
 </main>
 <script>if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js').catch(()=>{{}})</script>
 </body>

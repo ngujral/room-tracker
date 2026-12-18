@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "ca.roomleft.app",
+      "sha256_cert_fingerprints": [
+        "3E:25:17:84:84:B4:02:56:C3:C4:62:20:E5:4B:9E:40:3C:48:10:92:C4:83:E3:2A:33:8C:AD:30:0D:DE:7E:9D"
+      ]
+    }
+  }
+]
